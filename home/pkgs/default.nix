@@ -1,0 +1,78 @@
+{ pkgs, ... }:
+{
+  home.packages = with pkgs; [
+    discord
+    loupe
+    obsidian
+
+    kdePackages.dolphin
+    yazi
+
+    zed-editor
+    neovim
+
+    nil
+    nixd
+    nixfmt
+    statix
+
+    prettier
+    ruff
+    stylua
+
+    fzf
+    psmisc
+    ripgrep
+    tree
+
+    ffmpeg
+    ffmpegthumbnailer
+    obs-studio
+    playerctl
+    pwvucontrol
+    yt-dlp
+
+    cliphist
+    libnotify
+    wl-clipboard
+
+    gnutar
+    unrar
+    unzip
+    zip
+
+    hyprpicker
+    hyprshot
+    hyprshutdown
+
+    gh
+
+    bun
+    nodejs
+
+    go
+    gopls
+
+    gcc
+    cmake
+    ninja
+    pkg-config
+
+    python3
+    basedpyright
+
+    rustc
+    cargo
+
+    typescript
+    typescript-language-server
+    tailwindcss-language-server
+    vscode-langservers-extracted
+    emmet-language-server
+    astro-language-server
+
+    lua-language-server
+
+    bash-language-server
+  ];
+}
