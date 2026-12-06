@@ -11,5 +11,6 @@
     ./mpv.nix
     ./rofi.nix
     ./themes.nix
+    ./waybar.nix
   ];
 }
