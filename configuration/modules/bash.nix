@@ -4,6 +4,8 @@
     shellAliases = {
       vi = "nvim";
       vim = "nvim";
+      dot = "cd ~/dotnix";
+      pkg = "vim ~/dotnix/home/pkgs/default.nix";
       mpp = "mpvpaper -f -o 'no-audio --loop-playlist shuffle hwdec=vaapi' DVI-D-1";
       nrs = "sudo nixos-rebuild switch --flake ~/dotnix#nixos-btw";
       ncg = "sudo nix-collect-garbage -d";
