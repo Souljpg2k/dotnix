@@ -62,6 +62,7 @@
     basedpyright
 
     rustc
+    rust-analyzer
     cargo
 
     typescript
