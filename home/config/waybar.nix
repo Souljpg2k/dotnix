@@ -130,17 +130,15 @@ in
       }
       .modules-left {
         margin-left: ${modules.mx};
-        padding-right: 1rem;
       }
       .modules-right {
         margin-right: ${modules.mx};
-        padding-right: 0.5rem;
       }
       #custom-logo {
-        margin-right: 0.5rem;
+        margin-right: 0.2rem;
       }
       #workspaces {
-        margin-right: 1rem;
+        margin-right: 0.5rem;
       }
       #workspaces button {
         font-weight: 400;
@@ -167,7 +165,7 @@ in
         min-width: 30px;
       }
       #network, #language {
-        margin-left: 1rem;
+        margin-left: 0.5rem;
       }
     '';
   };
