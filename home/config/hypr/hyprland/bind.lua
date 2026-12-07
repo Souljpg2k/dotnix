@@ -1,14 +1,14 @@
 local terminal = "kitty"
 local terminal2 = "foot"
-local fileManager = "dolphin"
+local fileManager = "nautilus"
 local browser = "helium"
 local browser2 = "zen-beta"
 local closeWindowBind = hl.bind("SUPER + C", hl.dsp.window.close())
 
 -- Exit hyprland
 hl.bind(
-    "SUPER + SHIFT + M",
-    hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
+	"SUPER + SHIFT + M",
+	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
 )
 
 -- Windows
@@ -28,10 +28,10 @@ hl.bind("SUPER + SHIFT + C", hl.dsp.exec_cmd("code"))
 hl.bind("SUPER + R", hl.dsp.exec_cmd("rofi -show drun"))
 hl.bind("SUPER + SHIFT + R", hl.dsp.exec_cmd("rofi -show run"))
 hl.bind(
-    "SUPER + D",
-    hl.dsp.exec_cmd(
-        "cliphist list | rofi -dmenu -p '> '  -no-show-icons -display-columns 2 | cliphist decode | wl-copy"
-    )
+	"SUPER + D",
+	hl.dsp.exec_cmd(
+		"cliphist list | rofi -dmenu -p '> '  -no-show-icons -display-columns 2 | cliphist decode | wl-copy"
+	)
 )
 hl.bind("SUPER + SHIFT + X", hl.dsp.exec_cmd("cliphist wipe"))
 
@@ -51,9 +51,9 @@ hl.bind("SUPER + down", hl.dsp.focus({ direction = "down" }))
 -- Switch workspaces with SUPER + [0-9]
 -- Move active window to a workspace with SUPER + SHIFT + [0-9]
 for i = 1, 10 do
-    local key = i % 10 -- 10 maps to key 0
-    hl.bind("SUPER + " .. key, hl.dsp.focus({ workspace = i }))
-    hl.bind("SUPER + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
+	local key = i % 10 -- 10 maps to key 0
+	hl.bind("SUPER + " .. key, hl.dsp.focus({ workspace = i }))
+	hl.bind("SUPER + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
 -- Example special workspace (scratchpad)

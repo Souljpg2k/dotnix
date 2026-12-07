@@ -4,7 +4,7 @@ binds {
     Mod+Return hotkey-overlay-title="Terminal: foot"           { spawn "foot"; }
     Mod+D      hotkey-overlay-title="App launcher: rofi"       { spawn-sh "rofi -show drun"; }
     Mod+A      hotkey-overlay-title="Color picker: hyprpicker" { spawn-sh "hyprpicker -a"; }
-    Mod+E      hotkey-overlay-title="File manager: dolphin"    { spawn "dolphin"; }
+    Mod+E      hotkey-overlay-title="File manager: nautilus"    { spawn "nautilus"; }
     Mod+Alt+L  hotkey-overlay-title="Lock screen: hyprlock"    { spawn "hyprlock"; }
 
     Mod+Shift+D hotkey-overlay-title="Clipboard" { spawn-sh "cliphist list | rofi -dmenu -p '> ' -display-columns 2 | cliphist decode | wl-copy"; }
