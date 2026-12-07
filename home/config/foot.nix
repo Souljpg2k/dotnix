@@ -13,7 +13,7 @@
       };
       colors-dark = {
         alpha = 0.5;
-        background = "1a1638";
+        background = "0c0912";
         foreground = "e6e4ff";
         selection-background = "3b3370";
         selection-foreground = "ffffff";

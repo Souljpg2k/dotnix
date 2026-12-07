@@ -18,7 +18,7 @@
       dynamic_background_opacity = true;
       shell = "fish";
 
-      background = "#1a1638";
+      background = "#0c0912";
       foreground = "#e6e4ff";
       selection_background = "#3b3370";
       selection_foreground = "#ffffff";
