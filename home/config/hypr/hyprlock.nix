@@ -16,6 +16,12 @@ in
       general = {
         hide_cursor = true;
       };
+      background = {
+        monitor = "";
+        path = "screenshot";
+        blur_passes = 3;
+        blur_size = 8;
+      };
       input-field = [
         {
           monitor = "";
