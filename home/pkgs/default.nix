@@ -5,7 +5,6 @@
     loupe
     obsidian
 
-    kdePackages.dolphin
     nautilus
     yazi
 
