@@ -1,7 +1,4 @@
 { pkgs, inputs, ... }:
-let
-  app-menu = "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
-in
 {
   programs = {
     hyprland = {
@@ -28,11 +25,6 @@ in
       "root"
       "@wheel"
     ];
-  };
-
-  environment.etc."xdg/menus/applications.menu".source = app-menu;
-  xdg.mime.defaultApplications = {
-    "inode/directory" = "org.kde.dolphin.desktop";
   };
 
   security.pam.services.hyprlock = { };
