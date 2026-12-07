@@ -8,7 +8,6 @@
     kdePackages.dolphin
     yazi
 
-    zed-editor
     neovim
 
     nil
