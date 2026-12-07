@@ -6,6 +6,7 @@
     obsidian
 
     kdePackages.dolphin
+    nautilus
     yazi
 
     neovim

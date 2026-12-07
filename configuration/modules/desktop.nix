@@ -15,6 +15,7 @@ in
 
   programs.niri = {
     enable = true;
+    useNautilus = true;
   };
 
   programs.dconf.enable = true;
