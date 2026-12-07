@@ -30,7 +30,9 @@ in
         modules-left = [
           "custom/logo"
           "hyprland/workspaces"
+          "niri/workspaces"
           "hyprland/window"
+          "niri/window"
         ];
         modules-right = [
           "pulseaudio"
@@ -38,6 +40,7 @@ in
           "memory"
           "clock"
           "hyprland/language"
+          "niri/language"
           "network"
         ];
         "custom/logo" = {
@@ -54,6 +57,9 @@ in
             "*" = 4;
           };
         };
+        "niri/workspaces" = {
+          format = "{}";
+        };
         "hyprland/window" = {
           format = "{class}";
           max-length = 20;
@@ -63,11 +69,22 @@ in
             "^$" = "Desktop";
           };
         };
+        "niri/window" = {
+          format = "{app_id}";
+          icon = true;
+          icon-size = 16;
+        };
         "hyprland/language" = {
           format = "{}";
           format-en = "US";
           format-th = "TH";
           on-click = "hyprctl switchxkblayout all next";
+        };
+        "niri/language" = {
+          format = "{}";
+          format-en = "US";
+          format-th = "TH";
+          on-click = "niri msg action switch-layout next";
         };
         "pulseaudio" = {
           format = "󰎇   {volume}";
