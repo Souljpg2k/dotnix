@@ -13,6 +13,5 @@
     ./rofi.nix
     ./themes.nix
     ./waybar.nix
-    ./zed.nix
   ];
 }
