@@ -2,8 +2,8 @@ let
   bar = {
     logo = " ";
     height = 30;
-    width = 800;
-    margin = 3;
+    my = 3;
+    mx = 10;
     radius = "18px";
     colBg = "rgba(28, 28, 30, 0.9)";
     colFg = "rgba(255, 255, 255, 1)";
@@ -23,10 +23,9 @@ in
         layer = "top";
         position = "top";
         height = bar.height;
-        width = bar.width;
-        margin-top = bar.margin;
-        margin-left = bar.margin;
-        margin-right = bar.margin;
+        margin-top = bar.my;
+        margin-left = bar.mx;
+        margin-right = bar.mx;
         modules-left = [
           "custom/logo"
           "hyprland/workspaces"
@@ -88,7 +87,7 @@ in
         };
         "pulseaudio" = {
           format = "󰎇   {volume}";
-          format-muted = "MUTE  {volume}";
+          format-muted = "󰎊   {volume}";
           on-click-right = "pwvucontrol";
           scroll-step = 2;
           tooltip = false;
@@ -169,6 +168,9 @@ in
       #workspaces button.empty {
         opacity: 0.5;
       }
+      #pulseaudio, #cpu, #memory {
+        min-width: 40px;
+      }
       #pulseaudio.muted {
         opacity: 0.5;
       }
@@ -176,6 +178,7 @@ in
         margin-right: 1rem;
       }
       #clock {
+        min-width: 130px;
         margin-left: 1rem;
       }
       #language {
