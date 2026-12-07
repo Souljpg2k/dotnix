@@ -6,7 +6,6 @@
     ./fastfetch.nix
     ./foot.nix
     ./fish.nix
-    ./helix.nix
     ./kitty.nix
     ./mako.nix
     ./mpv.nix
