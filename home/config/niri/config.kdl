@@ -1,0 +1,44 @@
+include "./kdl/binds.kdl"
+include "./kdl/layout.kdl"
+include "./kdl/rules.kdl"
+
+spawn-at-startup "waybar"
+spawn-sh-at-startup "wl-paste --watch cliphist store"
+hotkey-overlay { skip-at-startup; }
+
+prefer-no-csd
+
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+output "eDP-1" { 
+    mode "1920x1080@120.030"
+    scale 2
+    transform "normal"
+    position x=1280 y=0
+}
+
+input {
+    keyboard {
+        numlock
+        repeat-delay 180
+        repeat-rate 80
+    }
+    touchpad {
+        tap
+        natural-scroll
+    }
+    focus-follows-mouse max-scroll-amount="0%"
+}
+
+animations {
+    on
+    slowdown 3.0
+}
+
+blur {
+    on
+    passes 3
+    offset 2.0
+    noise 0.2
+    saturation 1.0
+}

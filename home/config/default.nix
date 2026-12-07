@@ -1,6 +1,7 @@
 {
   imports = [
     ./hypr
+    ./niri
     ./btop.nix
     ./fastfetch.nix
     ./foot.nix
