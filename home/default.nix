@@ -4,8 +4,8 @@
     homeDirectory = "/home/arx";
     stateVersion = "26.05";
     sessionVariables = {
-      EDITOR = "zeditor";
-      VISUAL = "zeditor";
+      EDITOR = "nvim";
+      VISUAL = "nvim";
     };
   };
 
@@ -18,6 +18,8 @@
     enable = true;
     tray.enable = true;
   };
+
+  services.awww.enable = true;
 
   programs.home-manager.enable = true;
 }

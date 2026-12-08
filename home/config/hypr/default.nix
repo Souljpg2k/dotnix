@@ -11,7 +11,6 @@ in
 
   services = {
     hyprpolkitagent.enable = true;
-    awww.enable = true;
   };
 
   xdg.configFile = {
