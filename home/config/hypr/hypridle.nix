@@ -9,11 +9,11 @@
       };
       listener = [
         {
-          timeout = 400;
+          timeout = 600;
           on-timeout = "hyprlock";
         }
         {
-          timeout = 600;
+          timeout = 800;
           on-timeout = ''hyprctl dispatch 'hl.dsp.dpms({ action = "disable" })' '';
           on-resume = ''hyprctl dispatch 'hl.dsp.dpms({ action = "enable" })' '';
         }
