@@ -14,12 +14,15 @@
     ./pkgs
   ];
 
-  services.syncthing = {
-    enable = true;
-    tray.enable = true;
+  services = {
+    syncthing = {
+      enable = true;
+      tray.enable = true;
+    };
+    awww = {
+      enable = true;
+    };
   };
-
-  services.awww.enable = true;
 
   programs.home-manager.enable = true;
 }
