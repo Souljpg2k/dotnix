@@ -40,6 +40,9 @@
     unzip
     zip
 
+    quickshell
+    qt6.qtdeclarative
+
     hyprpicker
     hyprshot
     hyprshutdown
