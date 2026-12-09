@@ -2,7 +2,6 @@ include "./kdl/binds.kdl"
 include "./kdl/layout.kdl"
 include "./kdl/rules.kdl"
 
-spawn-at-startup "waybar"
 spawn-sh-at-startup "wl-paste --watch cliphist store"
 hotkey-overlay { skip-at-startup; }
 
@@ -19,6 +18,10 @@ output "eDP-1" {
 
 input {
     keyboard {
+        xkb {
+            layout "us,th"
+            options "grp:win_space_toggle"
+        }
         numlock
         repeat-delay 180
         repeat-rate 80

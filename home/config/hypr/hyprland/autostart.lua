@@ -1,6 +1,5 @@
 hl.on("hyprland.start", function()
-    hl.exec_cmd("waybar")
-    hl.exec_cmd("dbus-update-activation-environment --systemd --all")
+	hl.exec_cmd("dbus-update-activation-environment --systemd --all")
 	hl.exec_cmd("systemctl --user start opentabletdriver")
 	hl.exec_cmd("hyprctl setcursor Bibata-Modern-Classic 24")
 	hl.exec_cmd("wl-paste --type text --watch cliphist store")
