@@ -73,7 +73,6 @@
     tailwindcss-language-server
     vscode-langservers-extracted
     emmet-language-server
-    astro-language-server
 
     lua-language-server
 
