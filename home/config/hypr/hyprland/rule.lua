@@ -46,17 +46,6 @@ hl.window_rule({
 	match = { class = "kitty" },
 	no_blur = true,
 })
-hl.window_rule({
-	match = { class = "org.kde.dolphin" },
-	float = true,
-})
-hl.layer_rule({
-	match = { namespace = "waybar" },
-	ignore_alpha = 0,
-	blur = true,
-	blur_popups = true,
-	xray = true,
-})
 hl.layer_rule({
 	match = { namespace = "rofi" },
 	dim_around = false,

@@ -4,30 +4,6 @@ window-rule {
 }
 
 layer-rule {
-    match namespace="waybar"
-    geometry-corner-radius 18
-    background-effect {
-        blur true
-        xray true
-    }
-    popups {
-        geometry-corner-radius 18
-        background-effect {
-            xray true
-            blur true
-        }
-    }
-    shadow {
-        on
-        softness 8
-        spread 2
-        offset x=0 y=0
-        draw-behind-window true
-        color "#00000064"
-    }
-}
-
-layer-rule {
     match namespace="rofi"
     geometry-corner-radius 18
     shadow {
