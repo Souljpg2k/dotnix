@@ -1,5 +1,11 @@
+{ pkgs, ... }:
 {
-  programs.rofi.enable = true;
+  programs.rofi = {
+    enable = true;
+    plugins = with pkgs; [
+      rofi-calc
+    ];
+  };
   xdg.configFile."rofi/config.rasi".text = ''
     * {
         background: #1c1c1e;
@@ -16,6 +22,7 @@
         font: "Roboto Medium 12";
         display-drun: "> ";
         display-run: "> ";
+        display-calc: "calc  ";
     }
     window {
         background-color: @background;

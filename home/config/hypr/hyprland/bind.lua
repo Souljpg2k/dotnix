@@ -3,7 +3,9 @@ local terminal2 = "foot"
 local fileManager = "nautilus"
 local browser = "helium"
 local browser2 = "zen-beta"
-local closeWindowBind = hl.bind("SUPER + C", hl.dsp.window.close())
+
+-- Close window
+hl.bind("SUPER + C", hl.dsp.window.close())
 
 -- Exit hyprland
 hl.bind(
@@ -34,6 +36,7 @@ hl.bind(
 	)
 )
 hl.bind("SUPER + SHIFT + X", hl.dsp.exec_cmd("cliphist wipe"))
+hl.bind("SUPER + ALT + O", hl.dsp.exec_cmd("rofi -show calc -modi calc -no-show-match -no-sort -no-persist-history"))
 
 -- Hypr
 hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"))
