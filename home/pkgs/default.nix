@@ -55,6 +55,7 @@
     go
     gopls
 
+    clang-tools
     gcc
     cmake
     ninja
